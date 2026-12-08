@@ -64,7 +64,7 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| 🧬 **[Project 1 name](https://github.com/codeAbhi2/REPO)** | One line: problem it solves + result (e.g. "Classifies X with 92% accuracy") | Python, PyTorch |
+| 🧬 **[Breast-Cancer-Prediction-ML](https://github.com/codeAbhi2/Breast-Cancer-Prediction-ML)** | Compares Logistic Regression and Random Forest to classify tumors; about 98% test accuracy with cross-validation | Python, scikit-learn  |
 | 🤖 **[Project 2 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Python, scikit-learn |
 | 💬 **[Project 3 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Python, Transformers |
 | 🌐 **[Project 4 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Flutter / Django |
