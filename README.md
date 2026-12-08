@@ -66,7 +66,7 @@
 |---|---|---|
 | 🧬 **[Breast-Cancer-Prediction-ML](https://github.com/codeAbhi2/Breast-Cancer-Prediction-ML)** | Compares Logistic Regression and Random Forest to classify tumors; about 98% test accuracy with cross-validation | Python, scikit-learn  |
 | 🎬 **[Movie-Recommender-System](https://github.com/codeAbhi2/Movie-Recommender-System.-.git)** | Recommends similar movies from plots and genres, and answers requests like "scary movie with ghosts" | Python, scikit-learn, TF-IDF |
-| 💬 **[Project 3 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Python, Transformers |
+| 💬 **[SMS-Spam-Detector-NLP](https://github.com/codeAbhi2/REPO)** | One line: what it does | Python, Transformers |
 | 🌐 **[Project 4 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Flutter / Django |
 
 
