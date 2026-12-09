@@ -67,7 +67,7 @@
 | 🧬 **[Breast-Cancer-Prediction-ML](https://github.com/codeAbhi2/Breast-Cancer-Prediction-ML)** | Compares Logistic Regression and Random Forest to classify tumors; about 98% test accuracy with cross-validation | Python, scikit-learn  |
 | 🎬 **[Movie-Recommender-System](https://github.com/codeAbhi2/Movie-Recommender-System.-.git)** | Recommends similar movies from plots and genres, and answers requests like "scary movie with ghosts" | Python, scikit-learn, TF-IDF |
 | 💬 **[SMS-Spam-Detector-NLP](https://github.com/codeAbhi2/SMS-Spam-Detector-NLP..git)** | Detects spam messages from text using TF-IDF, about 98% accuracy |  Python, scikit-learn, NLP |
-| 🌐 **[Project 4 name](https://github.com/codeAbhi2/REPO)** | One line: what it does | Flutter / Django |
+| 🌐 **[Digit-Recognizer-CNN-PyTorch](https://github.com/codeAbhi2/Digit-Recognizer-CNN-PyTorch.-.git)** |CNN that reads handwritten digits| Python, PyTorch  |
 
 
 ---
